@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.example.costumerental.app-merged_res-34:/xml_backup_rules.xml.flat",
+        "source": "com.example.costumerental.app-main-36:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.costumerental.app-merged_res-34:/layout_item_rental.xml.flat",
+        "source": "com.example.costumerental.app-main-36:/layout/item_rental.xml"
+    },
+    {
+        "merged": "com.example.costumerental.app-merged_res-34:/drawable_size_badge_background.xml.flat",
+        "source": "com.example.costumerental.app-main-36:/drawable/size_badge_background.xml"
+    },
+    {
+        "merged": "com.example.costumerental.app-merged_res-34:/drawable_ic_costume_placeholder.xml.flat",
+        "source": "com.example.costumerental.app-main-36:/drawable/ic_costume_placeholder.xml"
+    },
+    {
+        "merged": "com.example.costumerental.app-merged_res-34:/layout_activity_rental_detail.xml.flat",
+        "source": "com.example.costumerental.app-main-36:/layout/activity_rental_detail.xml"
+    },
+    {
+        "merged": "com.example.costumerental.app-merged_res-34:/layout_activity_main.xml.flat",
+        "source": "com.example.costumerental.app-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.costumerental.app-merged_res-34:/layout_activity_add_rental.xml.flat",
+        "source": "com.example.costumerental.app-main-36:/layout/activity_add_rental.xml"
+    },
+    {
+        "merged": "com.example.costumerental.app-merged_res-34:/layout_activity_rental.xml.flat",
+        "source": "com.example.costumerental.app-main-36:/layout/activity_rental.xml"
+    },
+    {
+        "merged": "com.example.costumerental.app-merged_res-34:/layout_activity_costume_detail.xml.flat",
+        "source": "com.example.costumerental.app-main-36:/layout/activity_costume_detail.xml"
+    },
+    {
+        "merged": "com.example.costumerental.app-merged_res-34:/layout_item_costume.xml.flat",
+        "source": "com.example.costumerental.app-main-36:/layout/item_costume.xml"
+    },
+    {
+        "merged": "com.example.costumerental.app-merged_res-34:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.costumerental.app-main-36:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.costumerental.app-merged_res-34:/layout_activity_add_costume.xml.flat",
+        "source": "com.example.costumerental.app-main-36:/layout/activity_add_costume.xml"
+    }
+]

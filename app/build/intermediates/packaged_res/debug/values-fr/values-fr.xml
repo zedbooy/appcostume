@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_costume">Ajouter un Costume</string>
+    <string name="app_name">Location de Costumes</string>
+    <string name="cancel">Annuler</string>
+    <string name="confirm_delete">Êtes-vous sûr de vouloir supprimer ce costume?</string>
+    <string name="costume_available">Disponible</string>
+    <string name="costume_description">Description</string>
+    <string name="costume_image_url">URL de l\'image</string>
+    <string name="costume_name">Nom</string>
+    <string name="costume_not_available">Non Disponible</string>
+    <string name="costume_price">Prix</string>
+    <string name="costume_size">Taille</string>
+    <string name="delete">Supprimer</string>
+    <string name="edit">Modifier</string>
+    <string name="error_fields_required">Veuillez remplir tous les champs requis</string>
+    <string name="error_invalid_price">Veuillez entrer un prix valide</string>
+    <string name="error_loading">Erreur de chargement des costumes</string>
+    <string name="error_network">Erreur réseau. Vérifiez votre connexion.</string>
+    <string name="hint_description">Entrez la description</string>
+    <string name="hint_image_url">Entrez l\'URL de l\'image</string>
+    <string name="hint_name">Entrez le nom du costume</string>
+    <string name="hint_price">Entrez le prix</string>
+    <string name="hint_size">Entrez la taille (S, M, L, XL)</string>
+    <string name="loading">Chargement…</string>
+    <string name="no">Non</string>
+    <string name="no_costumes">Aucun costume disponible</string>
+    <string name="price_format">%.2f €</string>
+    <string name="save">Enregistrer</string>
+    <string name="success_added">Costume ajouté avec succès</string>
+    <string name="success_deleted">Costume supprimé avec succès</string>
+    <string name="success_updated">Costume mis à jour avec succès</string>
+    <string name="title_add_costume">Ajouter un Costume</string>
+    <string name="title_costume_list">Costumes Disponibles</string>
+    <string name="title_edit_costume">Modifier le Costume</string>
+    <string name="yes">Oui</string>
+</resources>

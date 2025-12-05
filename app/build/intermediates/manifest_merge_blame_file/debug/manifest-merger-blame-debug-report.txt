@@ -1,0 +1,172 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.costumerental"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Internet Permission - Required for API calls -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:6:5-67
+12-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:7:5-79
+13-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:7:22-76
+14
+15    <permission
+15-->[androidx.core:core:1.13.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\ff1daab44743f9b03150cbf7f85bcd81\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+16        android:name="com.example.costumerental.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+16-->[androidx.core:core:1.13.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\ff1daab44743f9b03150cbf7f85bcd81\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+17        android:protectionLevel="signature" />
+17-->[androidx.core:core:1.13.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\ff1daab44743f9b03150cbf7f85bcd81\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+18
+19    <uses-permission android:name="com.example.costumerental.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+19-->[androidx.core:core:1.13.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\ff1daab44743f9b03150cbf7f85bcd81\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+19-->[androidx.core:core:1.13.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\ff1daab44743f9b03150cbf7f85bcd81\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+20
+21    <application
+21-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:9:5-56:19
+22        android:allowBackup="true"
+22-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:10:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.13.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\ff1daab44743f9b03150cbf7f85bcd81\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+24        android:debuggable="true"
+25        android:extractNativeLibs="false"
+26        android:label="@string/app_name"
+26-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:11:9-41
+27        android:supportsRtl="true"
+27-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:12:9-35
+28        android:testOnly="true"
+29        android:theme="@style/Theme.CostumeRental"
+29-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:13:9-51
+30        android:usesCleartextTraffic="true" >
+30-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:14:9-44
+31
+32        <!-- Main Activity - Launcher -->
+33        <activity
+33-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:18:9-25:20
+34            android:name="com.example.costumerental.activities.MainActivity"
+34-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:19:13-52
+35            android:exported="true" >
+35-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:20:13-36
+36            <intent-filter>
+36-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:21:13-24:29
+37                <action android:name="android.intent.action.MAIN" />
+37-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:22:17-69
+37-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:22:25-66
+38
+39                <category android:name="android.intent.category.LAUNCHER" />
+39-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:23:17-77
+39-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:23:27-74
+40            </intent-filter>
+41        </activity>
+42
+43        <!-- Add/Edit Costume Activity -->
+44        <activity
+44-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:28:9-31:69
+45            android:name="com.example.costumerental.activities.AddCostumeActivity"
+45-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:29:13-58
+46            android:exported="false"
+46-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:30:13-37
+47            android:parentActivityName="com.example.costumerental.activities.MainActivity" />
+47-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:31:13-66
+48
+49        <!-- Costume Detail Activity -->
+50        <activity
+50-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:34:9-37:69
+51            android:name="com.example.costumerental.CostumeDetailActivity"
+51-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:35:13-50
+52            android:exported="true"
+52-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:36:13-36
+53            android:parentActivityName="com.example.costumerental.activities.MainActivity" />
+53-->D:\4thyearEmsi\appcostume\app\src\main\AndroidManifest.xml:37:13-66
+54
+55        <!--
+56        Rental Activities - Temporarily disabled (still using Retrofit)
+57        <activity
+58            android:name=".activities.RentalActivity"
+59            android:exported="false"
+60            android:parentActivityName=".activities.MainActivity" />
+61
+62        <activity
+63            android:name=".activities.AddRentalActivity"
+64            android:exported="false"
+65            android:parentActivityName=".activities.RentalActivity" />
+66
+67        <activity
+68            android:name=".activities.RentalDetailActivity"
+69            android:exported="false"
+70            android:parentActivityName=".activities.RentalActivity" />
+71        -->
+72
+73        <provider
+73-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\d7eafd21044949f99235c56d4739c317\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+74            android:name="androidx.startup.InitializationProvider"
+74-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\d7eafd21044949f99235c56d4739c317\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+75            android:authorities="com.example.costumerental.androidx-startup"
+75-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\d7eafd21044949f99235c56d4739c317\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+76            android:exported="false" >
+76-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\d7eafd21044949f99235c56d4739c317\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+77            <meta-data
+77-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\d7eafd21044949f99235c56d4739c317\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+78                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+78-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\d7eafd21044949f99235c56d4739c317\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+79                android:value="androidx.startup" />
+79-->[androidx.emoji2:emoji2:1.3.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\d7eafd21044949f99235c56d4739c317\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+80            <meta-data
+80-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ZEDBOY\.gradle\caches\transforms-3\25b8dec5de7e8577fe24c61e3788d8e4\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+81                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+81-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ZEDBOY\.gradle\caches\transforms-3\25b8dec5de7e8577fe24c61e3788d8e4\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+82                android:value="androidx.startup" />
+82-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\ZEDBOY\.gradle\caches\transforms-3\25b8dec5de7e8577fe24c61e3788d8e4\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+83            <meta-data
+83-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+84                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+84-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+85                android:value="androidx.startup" />
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+86        </provider>
+87
+88        <receiver
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+89            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+90            android:directBootAware="false"
+90-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+91            android:enabled="true"
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+92            android:exported="true"
+92-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+93            android:permission="android.permission.DUMP" >
+93-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+95                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+95-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+96            </intent-filter>
+97            <intent-filter>
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+98                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+98-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+98-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+99            </intent-filter>
+100            <intent-filter>
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+101                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+101-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+101-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+102            </intent-filter>
+103            <intent-filter>
+103-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+104                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+104-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZEDBOY\.gradle\caches\transforms-3\fff6194d226117f717fa804aab3079e9\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+105            </intent-filter>
+106        </receiver>
+107    </application>
+108
+109</manifest>
